@@ -1,0 +1,76 @@
+# ====================================
+# Hugo Academic (Hugo Blox) 配置
+# ====================================
+baseURL = 'https://zhang-research-lab.netlify.app/'
+locale = 'en-us'
+title = '陈张俊一 | 个人主页'
+
+# 分页
+paginate = 10
+
+# 摘要长度
+summaryLength = 30
+
+# 安全策略（Hugo v0.116+ 需要显式放行环境变量）
+[security]
+  [security.funcs]
+    getenv = ['^HUGO_', '^CI$', '^WC_POST_CSS$']
+
+# 代码高亮 + 放行 raw HTML
+[markup]
+  [markup.highlight]
+    style = 'github-dark'
+  [markup.goldmark.renderer]
+    unsafe = true
+
+# 模块配置
+[module]
+  [[module.imports]]
+    path = "github.com/HugoBlox/hugo-blox-builder/modules/blox-bootstrap/v5"
+
+# 主题色
+[params.appearance]
+  theme = "light"
+  font = "inter"
+
+# SEO
+[params.seo]
+  site_type = "Person"
+  org_name = "Tsinghua University"
+
+# 站点信息
+[params.site]
+  description = "智能感知工程本科生 | 探索感知与AI的交叉前沿"
+  author = "陈张俊一"
+
+# 联系方式
+[params.contact]
+  email = "wei.zhang@tsinghua.edu.cn"
+  phone = "+86 10 6278 1234"
+  office_hours = "周一 14:00–16:00"
+  appointment_url = "https://calendly.com"
+  [params.contact.address]
+    street = "上海交通大学 FIT 楼 405 室"
+    city = "北京"
+    postcode = "100084"
+    country = "中国"
+  [params.contact.contact_links.github]
+    icon = "github"
+    link = "https://github.com/weizhang-ai"
+
+# 区域设置
+[params.locale]
+  date_format = "Jan 2, 2006"
+  time_format = "15:04"
+
+# 导航
+[[menu.main]]
+  name = "首页"
+  url = "/"
+  weight = 10
+
+[[menu.main]]
+  name = "收藏"
+  url = "/bookmark/"
+  weight = 15
+

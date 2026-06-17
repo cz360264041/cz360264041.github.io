@@ -1,0 +1,16 @@
+# Hugo
+/public/
+/resources/_gen/
+/.hugo_build.lock
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Personal files (not for deployment)
+communicate.txt
+微信步数.txt
+人物照片.jpg
+真实人物照片.jpg
+真实人物照片2.jpg
+风景/

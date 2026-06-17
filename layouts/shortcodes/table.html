@@ -1,0 +1,38 @@
+{{/*
+  Local override of Hugo Blox table shortcode.
+  Replaces getCSV (removed in Hugo v0.130+) with transform.Unmarshal.
+*/}}
+{{- $file := .Get 0 -}}
+{{- if $file -}}
+  {{- $resource := resources.Get $file -}}
+  {{- if $resource -}}
+    {{- $rows := $resource | transform.Unmarshal -}}
+    <div class="table-responsive">
+      <table>
+        {{- range $rowIdx, $row := $rows -}}
+          {{- if eq $rowIdx 0 -}}
+            <thead>
+              <tr>
+                {{- range $row -}}
+                  <th>{{ . }}</th>
+                {{- end -}}
+              </tr>
+            </thead>
+            <tbody>
+          {{- else -}}
+              <tr>
+                {{- range $row -}}
+                  <td>{{ . }}</td>
+                {{- end -}}
+              </tr>
+          {{- end -}}
+        {{- end -}}
+            </tbody>
+      </table>
+    </div>
+  {{- else -}}
+    {{- errorf "table shortcode: file '%s' not found in assets/" $file -}}
+  {{- end -}}
+{{- else -}}
+  {{- .Inner | markdownify -}}
+{{- end -}}

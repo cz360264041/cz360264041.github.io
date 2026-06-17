@@ -1,0 +1,33 @@
+{{/* Avatar override — 生成大图 + 点击切换照片 */}}
+{{- $person := . -}}
+{{- $avatar := ($person.Resources.ByType "image").GetMatch "*avatar.jpg" -}}
+{{- $avatar2 := ($person.Resources.ByType "image").GetMatch "*avatar2.jpg" -}}
+{{- if $avatar -}}
+  {{- $image := $avatar.Fit "500x500" -}}
+  {{- $image2 := "" -}}
+  {{- if $avatar2 -}}
+    {{- $image2 = $avatar2.Fit "500x500" -}}
+  {{- end -}}
+  <div class="avatar-wrapper">
+    <img class="avatar avatar-circle" id="avatarImg"
+         src="{{ $image.RelPermalink }}" alt="{{ $person.Title }}"
+         width="{{ $image.Width }}" height="{{ $image.Height }}" loading="lazy"
+         {{ if $image2 }}data-alt-src="{{ $image2.RelPermalink }}" style="cursor:pointer;" title="点击切换照片"{{ end }}>
+  </div>
+  {{- if $image2 -}}
+  <script>
+  (function() {
+    var img = document.getElementById('avatarImg');
+    if (!img) return;
+    var src1 = img.src;
+    var src2 = img.getAttribute('data-alt-src');
+    if (!src2) return;
+    img.addEventListener('click', function() {
+      var tmp = img.src;
+      img.src = img.getAttribute('data-alt-src');
+      img.setAttribute('data-alt-src', tmp);
+    });
+  })();
+  </script>
+  {{- end -}}
+{{- end -}}
