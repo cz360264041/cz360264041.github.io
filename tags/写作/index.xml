@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>写作 | 陈张俊一 | 个人主页</title><link>https://zhang-research-lab.netlify.app/tags/%E5%86%99%E4%BD%9C/</link><atom:link href="https://zhang-research-lab.netlify.app/tags/%E5%86%99%E4%BD%9C/index.xml" rel="self" type="application/rss+xml"/><description>写作</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Sun, 01 Mar 2026 00:00:00 +0000</lastBuildDate><image><url>https://zhang-research-lab.netlify.app/media/icon_hu_d618173b9ba69b7d.png</url><title>写作</title><link>https://zhang-research-lab.netlify.app/tags/%E5%86%99%E4%BD%9C/</link></image><item><title>如何写出一篇优秀的机器学习论文：五年审稿经验总结</title><link>https://zhang-research-lab.netlify.app/post/research-tips/</link><pubDate>Sun, 01 Mar 2026 00:00:00 +0000</pubDate><guid>https://zhang-research-lab.netlify.app/post/research-tips/</guid><description>&lt;p&gt;在担任 NeurIPS、ACL、ICML 的领域主席并审阅 500+ 篇论文之后，我逐渐总结出决定论文成败的一些规律。以下是我认为最重要的几点。&lt;/p&gt;
+&lt;h2 id="1-故事先于一切"&gt;1. 故事先于一切&lt;/h2&gt;
+&lt;p&gt;最常见的错误：把论文写成一份实验清单，缺乏连贯的叙事线索。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;好的叙事&lt;/strong&gt;：&amp;ldquo;我们发现 X 现象 → 假设 Y 是原因 → 设计 Z 来验证 → 结果证实/证伪 → 提炼出普适性洞察&amp;rdquo;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;坏的叙事&lt;/strong&gt;：&amp;ldquo;我们在 2 个基准上试了 5 种架构和 3 种损失函数。第 3 种架构配合第 2 种损失函数效果最佳。&amp;rdquo;&lt;/p&gt;
+&lt;h2 id="2-摘要决定生死"&gt;2. 摘要决定生死&lt;/h2&gt;
+&lt;p&gt;审稿人通常在 30 秒内做出判断。你的摘要&lt;strong&gt;必须&lt;/strong&gt;回答以下问题：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;什么问题？（一句话）&lt;/li&gt;
+&lt;li&gt;为什么难？（一句话）&lt;/li&gt;
+&lt;li&gt;你的核心思路是什么？（1–2 句）&lt;/li&gt;
+&lt;li&gt;有什么证据证明它有效？（一句话）&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="3-图表--表格--纯文字"&gt;3. 图表 &amp;gt; 表格 &amp;gt; 纯文字&lt;/h2&gt;
+&lt;p&gt;一张好图胜过千言万语。请花时间打磨：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;第 1 页的一张&lt;strong&gt;清晰的概念图&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;一张外行也能看懂的&lt;strong&gt;架构图&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;让结论一目了然的&lt;strong&gt;实验结果图&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="4-消融实验必不可少"&gt;4. 消融实验必不可少&lt;/h2&gt;
+&lt;p&gt;如果你无法展示你的方法&lt;strong&gt;为什么&lt;/strong&gt;有效，说明你还没有真正理解它。每个模块都要么被证明有贡献，要么在消融中被移除。&lt;/p&gt;
+&lt;h2 id="5-局限性诚实是最好的策略"&gt;5. 局限性：诚实是最好的策略&lt;/h2&gt;
+&lt;p&gt;我审过的最好的论文，都有一个坦诚的局限性章节。它能建立信任，还能提前消解审稿人的质疑。&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;写作好论文是一种独立于科研能力之外的技能——但它同样重要，需要刻意练习。&lt;/p&gt;</description></item></channel></rss>

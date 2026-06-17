@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>NLP | 陈张俊一 | 个人主页</title><link>https://zhang-research-lab.netlify.app/tags/nlp/</link><atom:link href="https://zhang-research-lab.netlify.app/tags/nlp/index.xml" rel="self" type="application/rss+xml"/><description>NLP</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Sat, 01 Jun 2024 00:00:00 +0000</lastBuildDate><image><url>https://zhang-research-lab.netlify.app/media/icon_hu_d618173b9ba69b7d.png</url><title>NLP</title><link>https://zhang-research-lab.netlify.app/tags/nlp/</link></image><item><title>LinguaFlow — 统一多语言 NLP 平台</title><link>https://zhang-research-lab.netlify.app/project/nlp-platform/</link><pubDate>Sat, 01 Jun 2024 00:00:00 +0000</pubDate><guid>https://zhang-research-lab.netlify.app/project/nlp-platform/</guid><description>&lt;h2 id="-linguaflow"&gt;🚀 LinguaFlow&lt;/h2&gt;
+&lt;p&gt;一个可用于生产环境的多语言 NLP 开源平台，支持 &lt;strong&gt;80+ 种语言&lt;/strong&gt;，包括 15 种低资源语言。&lt;/p&gt;
+&lt;h3 id="核心特性"&gt;核心特性&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;🌍 通用分词器&lt;/strong&gt;：高效处理 80+ 语言，词表规模 25 万&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;📊 零样本跨语言迁移&lt;/strong&gt;：在下游任务中达到单语模型 92% 的性能&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;⚡ 流式处理管线&lt;/strong&gt;：每秒处理 1 万+ 文档，延迟低于 100ms&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;🔧 模块化架构&lt;/strong&gt;：通过配置文件即可替换编码器、解码器、分词器等组件&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="技术栈"&gt;技术栈&lt;/h3&gt;
+&lt;p&gt;&lt;code&gt;PyTorch&lt;/code&gt; &lt;code&gt;Transformers&lt;/code&gt; &lt;code&gt;vLLM&lt;/code&gt; &lt;code&gt;ONNX Runtime&lt;/code&gt; &lt;code&gt;FastAPI&lt;/code&gt; &lt;code&gt;React&lt;/code&gt;&lt;/p&gt;
+&lt;h3 id="数据"&gt;数据&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;⭐ GitHub 2500+ 星&lt;/li&gt;
+&lt;li&gt;📦 PyPI 月下载量 5 万+&lt;/li&gt;
+&lt;li&gt;👥 30+ 贡献者&lt;/li&gt;
+&lt;li&gt;🏭 已在 3 家世界 500 强企业部署&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>

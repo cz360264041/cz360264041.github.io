@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Publications | 陈张俊一 | 个人主页</title><link>https://zhang-research-lab.netlify.app/publication/</link><atom:link href="https://zhang-research-lab.netlify.app/publication/index.xml" rel="self" type="application/rss+xml"/><description>Publications</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 10 Dec 2025 00:00:00 +0000</lastBuildDate><image><url>https://zhang-research-lab.netlify.app/media/icon_hu_d618173b9ba69b7d.png</url><title>Publications</title><link>https://zhang-research-lab.netlify.app/publication/</link></image><item><title>LION：面向统一多模态理解的语言-图像全连接网络</title><link>https://zhang-research-lab.netlify.app/publication/conference-paper/</link><pubDate>Wed, 10 Dec 2025 00:00:00 +0000</pubDate><guid>https://zhang-research-lab.netlify.app/publication/conference-paper/</guid><description>&lt;h2 id="亮点"&gt;亮点&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;🏆 12 项多模态基准测试达到 &lt;strong&gt;SOTA&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;⚡ 比竞争模型&lt;strong&gt;少用 40% 参数&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;🧩 独创的跨模态注意力路由器机制&lt;/li&gt;
+&lt;li&gt;🌐 开源：代码、权重、演示均已公开&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>多模态大语言模型综述：架构、训练与应用</title><link>https://zhang-research-lab.netlify.app/publication/preprint/</link><pubDate>Tue, 15 Apr 2025 00:00:00 +0000</pubDate><guid>https://zhang-research-lab.netlify.app/publication/preprint/</guid><description>&lt;h2 id="影响力"&gt;影响力&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;📈 3 个月内&lt;strong&gt;被引 200+ 次&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;⭐ TMLR 阅读量前十&lt;/li&gt;
+&lt;li&gt;📋 覆盖 80+ 款 MLLM 的完整分类体系&lt;/li&gt;
+&lt;li&gt;🎯 被全球 15+ 所高校选为课程参考资料&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>语言模型是少样本多语言学习者</title><link>https://zhang-research-lab.netlify.app/publication/journal-article/</link><pubDate>Sun, 09 Jul 2023 00:00:00 +0000</pubDate><guid>https://zhang-research-lab.netlify.app/publication/journal-article/</guid><description>&lt;h2 id="摘要"&gt;摘要&lt;/h2&gt;
+&lt;p&gt;本文荣获 &lt;strong&gt;ACL 2023 最佳论文奖&lt;/strong&gt;。我们发现大语言模型通过规模扩展能够自然习得多语言能力，挑战了&amp;quot;必须针对每种语言独立开发模型&amp;quot;的传统范式。&lt;/p&gt;</description></item></channel></rss>
